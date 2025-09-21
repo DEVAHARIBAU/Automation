@@ -1,0 +1,13 @@
+{
+    "tasks": [
+        {
+            "name": "Click Sample Button",
+            "image": "button.png"
+        },
+        {
+            "name": "Click Icon",
+            "image": "icon.png"
+        }
+    ],
+    "screenshot_after_click": true
+}
